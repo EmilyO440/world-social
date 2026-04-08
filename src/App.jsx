@@ -42,10 +42,10 @@ const data = {
 }
 
 const colors = {
-  Instagram: "#E1306C",
-  TikTok: "#69C9D0",
+  Instagram: "#db48ee",
+  TikTok: "#77ff65",
   YouTube: "#FF0000",
-  LinkedIn: "#0077B5",
+  LinkedIn: "#0044ff",
 }
 
 export default function App() {
